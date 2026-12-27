@@ -1,0 +1,39 @@
+{
+  "apps": [
+    {
+      "id": "ao.luis.canais",
+      "nome": "Telawvisor",
+      "frase": "Televisão, rádio e filmes",
+      "descricao": "Canais de televisão e rádio de todo o mundo, filmes clássicos gratuitos, favoritos e guia de canais. Funciona no telemóvel e na box do televisor.",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/telawvisor.png"
+    },
+    {
+      "id": "ao.luis.descarrega",
+      "nome": "Downlawder",
+      "frase": "Descarrega vídeos da Internet",
+      "descricao": "Cola o endereço de um vídeo, ou abre a página no navegador da app, e guarda-o no telemóvel. Também descarrega listas inteiras.",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/downlawder.png"
+    },
+    {
+      "id": "ao.luis.digitalaw",
+      "nome": "Digitalaw",
+      "frase": "Digitaliza documentos para PDF",
+      "descricao": "Fotografa documentos, endireita as páginas e guarda-as em PDF. Reconhece o texto, para poderes copiá-lo ou procurá-lo.",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/digitalaw.png"
+    },
+    {
+      "id": "ao.luis.controlaw",
+      "nome": "Controlaw",
+      "frase": "Comando para televisores e boxes",
+      "descricao": "Encontra os aparelhos da tua rede Wi-Fi e mostra o comando certo para cada um: televisores, boxes Android, colunas e lâmpadas.",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/controlaw.png"
+    },
+    {
+      "id": "ao.luis.lawja",
+      "nome": "Lawja",
+      "frase": "A nossa loja de apps",
+      "descricao": "",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/lawja.png"
+    }
+  ]
+}
