@@ -3,12 +3,12 @@
 
     python3 ferramentas/publicar.py Telawvisor-android.apk --novidades "Abre mais depressa"
 
-Lê do próprio APK a versão, a chave e os aparelhos compatíveis, cria a release com o ficheiro
-e actualiza catalogo.json. Falta depois só o commit e o push de catalogo.json.
-Precisa de: gh com acesso a este repositório, e do Android build-tools (aapt2, apksigner) no PATH.
+Lê do próprio APK a versão, a chave e os aparelhos compatíveis, copia-o para apps/ e actualiza
+catalogo.json. Falta depois só o commit e o push.
+Precisa do Android build-tools (aapt2, apksigner) no PATH.
 Uma app nova tem de ser primeiro acrescentada a catalogo.json com id, nome, frase, descricao e icone.
 """
-import argparse, hashlib, json, os, re, subprocess, sys
+import argparse, hashlib, json, os, re, shutil, subprocess, sys
 
 REPO = "bwemau/loja-apps"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,24 +47,26 @@ if app.get("certificado", chaves[0]) != chaves[0]:
 if app.get("codigo", 0) >= codigo:
     sys.exit(f"A loja já tem a versão {app['versao']} ({app['codigo']}); esta é a {versao} ({codigo})")
 
-# Só a loja é «latest» e tem nome fixo: é isso que mantém válido o endereço de instalação do README.
-loja = id_ == "ao.luis.lawja"
-nome = "Lawja.apk" if loja else f"{app['nome']}-{versao}.apk"
-etiqueta = f"{app['nome'].lower()}-{versao}"
-release = json.loads(correr(
-    "gh", "api", f"repos/{REPO}/releases", "-f", f"tag_name={etiqueta}",
-    "-f", f"name={app['nome']} {versao}", "-f", f"body={a.novidades}",
-    "-f", f"make_latest={'true' if loja else 'false'}"))
-correr("gh", "api", "-X", "POST", "-H", "Content-Type: application/vnd.android.package-archive",
-       f"https://uploads.github.com/repos/{REPO}/releases/{release['id']}/assets?name={nome}", "--input", a.apk)
+if os.path.getsize(a.apk) > 99_000_000:
+    sys.exit("O GitHub não aceita ficheiros acima de 100 MB")
+
+pasta = os.path.join(RAIZ, "apps")
+os.makedirs(pasta, exist_ok=True)
+for velho in os.listdir(pasta):
+    if velho.startswith(app["nome"] + "-"):
+        os.remove(os.path.join(pasta, velho))
+nome = f"{app['nome']}-{versao}.apk"
+shutil.copyfile(a.apk, os.path.join(pasta, nome))
+if id_ == "ao.luis.lawja":  # Cópia com nome fixo, para o endereço de instalação do README não mudar.
+    shutil.copyfile(a.apk, os.path.join(pasta, "Lawja.apk"))
 
 with open(a.apk, "rb") as f:
     dados = f.read()
 app.update(
     novidades=a.novidades, versao=versao, codigo=codigo, minSdk=min_sdk, abis=abis,
     tamanho=len(dados), sha256=hashlib.sha256(dados).hexdigest(), certificado=chaves[0],
-    apk=f"https://github.com/{REPO}/releases/download/{etiqueta}/{nome}")
+    apk=f"https://raw.githubusercontent.com/{REPO}/main/apps/{nome}")
 with open(CATALOGO, "w", encoding="utf-8") as f:
     json.dump(catalogo, f, ensure_ascii=False, indent=2)
     f.write("\n")
-print(f"{app['nome']} {versao} publicada. Falta: git commit e push de catalogo.json")
+print(f"{app['nome']} {versao} preparada. Falta: git commit e push")
