@@ -5,35 +5,89 @@
       "nome": "Telawvisor",
       "frase": "Televisão, rádio e filmes",
       "descricao": "Canais de televisão e rádio de todo o mundo, filmes clássicos gratuitos, favoritos e guia de canais. Funciona no telemóvel e na box do televisor.",
-      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/telawvisor.png"
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/telawvisor.png",
+      "novidades": "",
+      "versao": "1.0.46",
+      "codigo": 46,
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "tamanho": 68953750,
+      "sha256": "59476ee83cef8695f027d4419c75ab17639246c608d0e39d349a071234301e84",
+      "certificado": "7414c17853efbdc6a23b0c65933a50654c792995a5d867fdb7ba889abfbc819c",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Telawvisor-1.0.46.apk"
     },
     {
       "id": "ao.luis.descarrega",
       "nome": "Downlawder",
       "frase": "Descarrega vídeos da Internet",
       "descricao": "Cola o endereço de um vídeo, ou abre a página no navegador da app, e guarda-o no telemóvel. Também descarrega listas inteiras.",
-      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/downlawder.png"
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/downlawder.png",
+      "novidades": "",
+      "versao": "1.9",
+      "codigo": 10,
+      "minSdk": 24,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "tamanho": 37243362,
+      "sha256": "167ce2dd2b84c7c2646dd55ef94ef0d2fd6820652fe03ad5f3af7341aa59fe71",
+      "certificado": "581e7f77840a1a18347fdc4c8df69576a85a08c01661bca908caf064c970c0f1",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Downlawder-1.9.apk"
     },
     {
       "id": "ao.luis.digitalaw",
       "nome": "Digitalaw",
       "frase": "Digitaliza documentos para PDF",
       "descricao": "Fotografa documentos, endireita as páginas e guarda-as em PDF. Reconhece o texto, para poderes copiá-lo ou procurá-lo.",
-      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/digitalaw.png"
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/digitalaw.png",
+      "novidades": "",
+      "versao": "1.0.1",
+      "codigo": 1,
+      "minSdk": 29,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "tamanho": 25082586,
+      "sha256": "6f4dac410f4f038514fc33a4dbc1c4881b18adf894ca2255558464a57e7efead",
+      "certificado": "93cac2b7fc210f983d3f5def6f01abf869b2826cfb846742866bd87bff514df2",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Digitalaw-1.0.1.apk"
     },
     {
       "id": "ao.luis.controlaw",
       "nome": "Controlaw",
       "frase": "Comando para televisores e boxes",
       "descricao": "Encontra os aparelhos da tua rede Wi-Fi e mostra o comando certo para cada um: televisores, boxes Android, colunas e lâmpadas.",
-      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/controlaw.png"
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/controlaw.png",
+      "novidades": "",
+      "versao": "1.0.3",
+      "codigo": 3,
+      "minSdk": 26,
+      "abis": [],
+      "tamanho": 5183760,
+      "sha256": "cdbb32e8679b85be9c9b8902582165fb501b3bd92518eb8da077102c695650d3",
+      "certificado": "a7687cf4359e59bcdc92506ebe06a46eec2d4dfec54b1f75fb6500612c297da7",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Controlaw-1.0.3.apk"
     },
     {
       "id": "ao.luis.lawja",
       "nome": "Lawja",
       "frase": "A nossa loja de apps",
       "descricao": "",
-      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/lawja.png"
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/lawja.png",
+      "novidades": "",
+      "versao": "1.0.1",
+      "codigo": 1,
+      "minSdk": 26,
+      "abis": [],
+      "tamanho": 5390403,
+      "sha256": "844a6b728320e08fc393d23cd6cedc68cd77ebb0e4956f78ddf6a8b1187367f2",
+      "certificado": "102b8de069eb4d2f578a14350fb006d42dc2604afd88c957dc66b7ec4b986c22",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Lawja-1.0.1.apk"
     }
   ]
 }
