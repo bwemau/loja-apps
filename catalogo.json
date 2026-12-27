@@ -6,9 +6,9 @@
       "frase": "Televisão, rádio e filmes",
       "descricao": "Canais de televisão e rádio de todo o mundo, filmes clássicos gratuitos, favoritos e guia de canais. Funciona no telemóvel e na box do televisor.",
       "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/telawvisor.png",
-      "novidades": "",
-      "versao": "1.0.46",
-      "codigo": 46,
+      "novidades": "Os Jogos de hoje voltam a aparecer.",
+      "versao": "1.0.59",
+      "codigo": 59,
       "minSdk": 26,
       "abis": [
         "arm64-v8a",
@@ -17,9 +17,9 @@
         "x86_64"
       ],
       "tamanho": 68953750,
-      "sha256": "59476ee83cef8695f027d4419c75ab17639246c608d0e39d349a071234301e84",
+      "sha256": "844c535d26ff509cf504b9a037214a2283728e219381281df3f183446b030ea2",
       "certificado": "7414c17853efbdc6a23b0c65933a50654c792995a5d867fdb7ba889abfbc819c",
-      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Telawvisor-1.0.46.apk"
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Telawvisor-1.0.59.apk"
     },
     {
       "id": "ao.luis.descarrega",
