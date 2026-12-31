@@ -62,17 +62,17 @@
       "frase": "Descarrega vídeos da Internet",
       "descricao": "Cola o endereço de um vídeo, ou abre a página no navegador da app, e guarda-o no telemóvel. Também descarrega listas inteiras.",
       "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/downlawder.png",
-      "novidades": "",
-      "versao": "1.9",
-      "codigo": 10,
+      "novidades": "Botão ↻ do navegador corrigido: recarrega a página e mostra uma barra de carregamento",
+      "versao": "1.9.1",
+      "codigo": 11,
       "minSdk": 24,
       "abis": [
         "arm64-v8a"
       ],
-      "tamanho": 37243362,
-      "sha256": "167ce2dd2b84c7c2646dd55ef94ef0d2fd6820652fe03ad5f3af7341aa59fe71",
+      "tamanho": 37243790,
+      "sha256": "68bf740a85cf9849e2c96dcecbe8f9a9aba15f9d914b3b90805b0e2d79afc37d",
       "certificado": "581e7f77840a1a18347fdc4c8df69576a85a08c01661bca908caf064c970c0f1",
-      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Downlawder-1.9.apk"
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Downlawder-1.9.1.apk"
     },
     {
       "id": "ao.luis.digitalaw",
