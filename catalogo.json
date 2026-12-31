@@ -43,18 +43,18 @@
       "frase": "Câmaras de vigilância de qualquer marca",
       "descricao": "Procura as câmaras da tua rede e mostra-as todas ao vivo no mesmo ecrã. Tira fotografias, grava vídeo, move a câmara e volta a ligar-se sozinha. As palavras-passe ficam cifradas no teu aparelho.",
       "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/vigilaw.png",
-      "novidades": "Primeira versão",
-      "versao": "1.0.2",
-      "codigo": 2,
+      "novidades": "Entra melhor nas câmaras Yoosee e iCSee, e explica que palavra-passe falta",
+      "versao": "1.0.3",
+      "codigo": 3,
       "minSdk": 26,
       "abis": [
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "tamanho": 49801800,
-      "sha256": "2b4c9c2a54aec85446ad4332f880fc5bf343f82c1fa20363bf20faf66d4a26fe",
+      "tamanho": 49804084,
+      "sha256": "092fe8f1d3d933375ce47a06abd08e993bc46f43f974f4045a50810cc4f11046",
       "certificado": "00e85d03ace31a0bd144aa250705f48729c68390180416bdc0c4bba19a4e588c",
-      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Vigilaw-1.0.2.apk"
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Vigilaw-1.0.3.apk"
     },
     {
       "id": "ao.luis.descarrega",
