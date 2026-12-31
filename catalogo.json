@@ -98,15 +98,15 @@
       "frase": "Comando para televisores e boxes",
       "descricao": "Encontra os aparelhos da tua rede Wi-Fi e mostra o comando certo para cada um: televisores, boxes Android, colunas e lâmpadas.",
       "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/controlaw.png",
-      "novidades": "As teclas vibram ao toque e podem fazer um som ligeiro (três pontos, no comando).",
-      "versao": "1.0.5",
-      "codigo": 5,
+      "novidades": "Botão para abrir as definições do televisor ou da box, e ligação mais persistente: insiste sozinha quando o aparelho não responde.",
+      "versao": "1.0.10",
+      "codigo": 10,
       "minSdk": 26,
       "abis": [],
-      "tamanho": 5186916,
-      "sha256": "52dcde078c3d6e9faf5161ae837755ae65410e2f0a2c60c1ed49124134475cc4",
+      "tamanho": 5190252,
+      "sha256": "a563e568676f14d7e577dfb34797c22ea686de5fa247ba0550ff484f07f6a2bc",
       "certificado": "a7687cf4359e59bcdc92506ebe06a46eec2d4dfec54b1f75fb6500612c297da7",
-      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Controlaw-1.0.5.apk"
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Controlaw-1.0.10.apk"
     },
     {
       "id": "ao.luis.lawja",
