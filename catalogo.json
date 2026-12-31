@@ -22,6 +22,22 @@
       "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Telawvisor-1.0.59.apk"
     },
     {
+      "id": "ao.luis.radiolaw",
+      "nome": "Radiolaw",
+      "frase": "Rádios de todo o mundo",
+      "descricao": "Ouve rádios de Angola e de todo o mundo, por país, género ou nome. Continua a tocar com o ecrã apagado, guarda favoritas e desliga-se sozinha ao fim do tempo que escolheres. Funciona no telemóvel e na box do televisor.",
+      "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/radiolaw.png",
+      "novidades": "Primeira versão na loja. Tenta um segundo endereço quando uma rádio não abre.",
+      "versao": "1.0.2",
+      "codigo": 2,
+      "minSdk": 26,
+      "abis": [],
+      "tamanho": 6082633,
+      "sha256": "18100faa316709c2ceb7a352a1f0a768e096110813ffc4cef632c09405e24f4a",
+      "certificado": "5752a6d71e42212af5a1be7b4f28312b0778dbe710a86ebc88db27f820cc4903",
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Radiolaw-1.0.2.apk"
+    },
+    {
       "id": "ao.luis.descarrega",
       "nome": "Downlawder",
       "frase": "Descarrega vídeos da Internet",
