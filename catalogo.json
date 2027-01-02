@@ -43,18 +43,18 @@
       "frase": "Câmaras de vigilância de qualquer marca",
       "descricao": "Procura as câmaras da tua rede e mostra-as todas ao vivo no mesmo ecrã. Tira fotografias, grava vídeo, move a câmara e volta a ligar-se sozinha. As palavras-passe ficam cifradas no teu aparelho.",
       "icone": "https://raw.githubusercontent.com/bwemau/loja-apps/main/icones/vigilaw.png",
-      "novidades": "Partilhar câmaras com outro telemóvel por código; setas para virar em todas as câmaras",
-      "versao": "1.0.10",
-      "codigo": 10,
+      "novidades": "Câmaras lado a lado em mosaico; as iCSee deixam de parar ao fim de um minuto; registo das falhas",
+      "versao": "1.0.11",
+      "codigo": 11,
       "minSdk": 26,
       "abis": [
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "tamanho": 50137184,
-      "sha256": "7344eab1d199b468f925d124736b4fe5ddcfb4f14ded0b74ff6eb08ddf43d098",
+      "tamanho": 50144212,
+      "sha256": "f0419768bf69fa8c6fe48e57fba2b421df8f2b79bbf8b5cbb1b234a0d1fb74b2",
       "certificado": "00e85d03ace31a0bd144aa250705f48729c68390180416bdc0c4bba19a4e588c",
-      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Vigilawnce-1.0.10.apk"
+      "apk": "https://raw.githubusercontent.com/bwemau/loja-apps/main/apps/Vigilawnce-1.0.11.apk"
     },
     {
       "id": "ao.luis.descarrega",
